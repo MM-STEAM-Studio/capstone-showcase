@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex | Sample Capstone Portfolio · Masterminds STEAM Studio</title>
+<meta name="description" content="Capstone portfolio: STEAM, Coding & Robotics, AI, Digital Arts and Business projects.">
+<!--
+  ============================================================
+  MASTERMINDS CAPSTONE PORTFOLIO TEMPLATE
+  ------------------------------------------------------------
+  HOW TO MAKE IT YOURS
+  1. Search this file for "EDIT" and replace the placeholder text.
+  2. Make a folder called  images/  next to this file.
+  3. Drop your photos in with the names used in the PROJECTS list
+     (e.g. images/radar.jpg). If a photo exists it shows up
+     automatically; if not, the drawing is shown instead.
+  4. Paste a YouTube video ID into "youtube" to embed a video.
+  5. Commit to GitHub and switch on GitHub Pages
+     (Settings -> Pages -> Deploy from branch -> main / root).
+
+  SAFETY: use your first name only. Do not add your home address,
+  phone number, school email or photos of other students without
+  their permission.
+  ============================================================
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --purple-900:#2a1145;
+    --purple-700:#4b1d7a;
+    --purple-600:#5d2a96;
+    --purple-500:#7438b8;
+    --purple-200:#e3d4f5;
+    --purple-50:#f7f2fc;
+    --amber:#ffb400;
+    --teal:#19b3a6;
+    --coral:#ff6b5b;
+    --sky:#3d9be9;
+    --lime:#7bc043;
+    --ink:#1d1730;
+    --muted:#655d78;
+    --card:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(42,17,69,.10);
+    --head:'Space Grotesk',system-ui,sans-serif;
+    --body:'Inter',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);color:var(--ink);background:var(--purple-50);line-height:1.6}
+  img{max-width:100%;display:block}
+  a{color:var(--purple-600)}
+  h1,h2,h3,h4{font-family:var(--head);line-height:1.15;color:var(--purple-900)}
+  .wrap{width:min(1150px,92%);margin-inline:auto}
+  section{padding:88px 0}
+  .eyebrow{display:inline-block;font-family:var(--head);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--purple-500);font-weight:700;margin-bottom:10px}
+  .section-title{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px}
+  .lead{color:var(--muted);max-width:640px;font-size:1.06rem}
+  .edit{background:#fff6d6;border-bottom:2px dashed var(--amber);padding:0 3px;border-radius:3px}
+
+  /* ---------- NAV ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--purple-200)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:1.15rem;color:var(--purple-900);text-decoration:none}
+  .logo-badge{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--purple-500),var(--purple-900));display:grid;place-items:center;color:#fff;font-size:1rem}
+  .nav-links{display:flex;gap:26px;list-style:none}
+  .nav-links a{text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem}
+  .nav-links a:hover{color:var(--purple-500)}
+  .menu-btn{display:none;background:none;border:0;font-size:1.6rem;color:var(--purple-900);cursor:pointer}
+
+  /* ---------- HERO ---------- */
+  .hero{background:radial-gradient(circle at 85% 15%,#8d4fd6 0,transparent 45%),linear-gradient(140deg,var(--purple-900),var(--purple-600));color:#fff;padding:96px 0 110px;overflow:hidden;position:relative}
+  .hero h1{color:#fff;font-size:clamp(2.4rem,5.5vw,4rem);margin:10px 0 18px}
+  .hero h1 span{color:var(--amber)}
+  .hero .eyebrow{color:var(--purple-200)}
+  .hero p{color:#e9ddf8;max-width:540px;font-size:1.1rem}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+  .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:.97rem;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-amber{background:var(--amber);color:var(--purple-900)}
+  .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+  .btn-purple{background:var(--purple-600);color:#fff}
+  .stats{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap}
+  .stat b{display:block;font-family:var(--head);font-size:2rem;color:#fff}
+  .stat small{color:var(--purple-200)}
+  .portrait{position:relative;aspect-ratio:4/5;border-radius:28px;border:3px dashed rgba(255,255,255,.45);background:rgba(255,255,255,.07);display:grid;place-items:center;text-align:center}
+  .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:25px}
+  .portrait .ph{padding:20px;color:var(--purple-200);font-size:.92rem}
+  .portrait .ph svg{display:block;margin:0 auto 12px}
+  .float-chip{position:absolute;background:#fff;color:var(--purple-900);font-weight:600;font-size:.85rem;padding:9px 14px;border-radius:12px;box-shadow:var(--shadow);display:flex;gap:8px;align-items:center;z-index:2}
+  .chip-a{top:8%;left:-14%}
+  .chip-b{bottom:10%;right:-10%}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .about-card{background:var(--card);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .skill{background:var(--purple-50);border:1px solid var(--purple-200);color:var(--purple-700);padding:7px 14px;border-radius:999px;font-size:.88rem;font-weight:500}
+  .pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px}
+  .pillar{background:var(--card);border-radius:16px;padding:20px;box-shadow:var(--shadow);border-top:5px solid var(--c)}
+  .pillar h4{font-size:1.05rem;margin:8px 0 4px}
+  .pillar p{color:var(--muted);font-size:.9rem}
+  .pillar .ico{font-size:1.6rem}
+
+  /* ---------- FEATURED ---------- */
+  .featured{background:#fff}
+  .feat-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;margin-top:36px}
+  .feat-media{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative;aspect-ratio:16/10;background:var(--purple-900)}
+  .feat-media img,.feat-media svg{width:100%;height:100%;object-fit:cover}
+  .badge{display:inline-block;background:var(--amber);color:var(--purple-900);font-weight:700;font-size:.75rem;padding:5px 12px;border-radius:999px;letter-spacing:.05em;text-transform:uppercase}
+  .steps{list-style:none;margin:22px 0;counter-reset:s}
+  .steps li{counter-increment:s;padding-left:46px;position:relative;margin-bottom:14px}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--purple-50);border:2px solid var(--purple-500);color:var(--purple-700);font-weight:700;display:grid;place-items:center;font-family:var(--head)}
+  .steps b{display:block;color:var(--purple-900)}
+  .steps span{color:var(--muted);font-size:.94rem}
+
+  /* ---------- PROJECTS ---------- */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 34px}
+  .filter{border:2px solid var(--purple-200);background:#fff;color:var(--purple-700);padding:9px 18px;border-radius:999px;font-weight:600;cursor:pointer;font-family:var(--body);font-size:.9rem}
+  .filter.active,.filter:hover{background:var(--purple-600);border-color:var(--purple-600);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px}
+  .card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;cursor:pointer}
+  .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(42,17,69,.18)}
+  .card-media{aspect-ratio:16/10;position:relative;overflow:hidden}
+  .card-media svg,.card-media img{width:100%;height:100%;object-fit:cover}
+  .tag{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:var(--purple-900);font-size:.74rem;font-weight:700;padding:5px 11px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em}
+  .tag i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--c)}
+  .card-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+  .card-body h3{font-size:1.2rem;margin-bottom:6px}
+  .card-body p{color:var(--muted);font-size:.93rem;flex:1}
+  .card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:.85rem;color:var(--muted)}
+  .card-foot b{color:var(--purple-600)}
+  .hidden{display:none!important}
+
+  /* ---------- MODAL ---------- */
+  .modal{position:fixed;inset:0;background:rgba(20,8,36,.72);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+  .modal.open{display:flex}
+  .modal-box{background:#fff;border-radius:24px;max-width:860px;width:100%;max-height:92vh;overflow:auto;position:relative}
+  .modal-media{aspect-ratio:16/8;overflow:hidden}
+  .modal-media svg,.modal-media img{width:100%;height:100%;object-fit:cover}
+  .modal-content{padding:30px 34px 36px}
+  .modal-content h3{font-size:1.8rem;margin:8px 0 10px}
+  .close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;font-size:1.4rem;cursor:pointer;box-shadow:var(--shadow);z-index:2}
+  .detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:22px 0}
+  .detail{background:var(--purple-50);border-radius:14px;padding:16px 18px}
+  .detail h4{font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--purple-500);margin-bottom:6px}
+  .detail p{font-size:.93rem;color:var(--ink)}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .video-slot{aspect-ratio:16/9;border-radius:14px;border:2px dashed var(--purple-200);display:grid;place-items:center;text-align:center;color:var(--muted);background:var(--purple-50);margin-top:8px;font-size:.92rem;padding:16px}
+  .video-slot iframe{width:100%;height:100%;border:0;border-radius:12px}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px}
+  .gallery div{aspect-ratio:1;border-radius:12px;border:2px dashed var(--purple-200);display:grid;place-items:center;color:var(--muted);font-size:.78rem;text-align:center;background:var(--purple-50);padding:6px;overflow:hidden;position:relative}
+  .gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+  /* ---------- JOURNEY ---------- */
+  .journey{background:linear-gradient(180deg,#fff,var(--purple-50))}
+  .timeline{position:relative;margin-top:44px}
+  .timeline::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;background:var(--purple-200);transform:translateX(-50%)}
+  .t-item{width:50%;padding:0 40px 36px;position:relative}
+  .t-item:nth-child(odd){left:0;text-align:right}
+  .t-item:nth-child(even){left:50%}
+  .t-item::after{content:"";position:absolute;top:6px;width:18px;height:18px;border-radius:50%;background:var(--amber);border:4px solid #fff;box-shadow:0 0 0 3px var(--purple-500)}
+  .t-item:nth-child(odd)::after{right:-9px}
+  .t-item:nth-child(even)::after{left:-9px}
+  .t-item small{font-weight:700;color:var(--purple-500);letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+  .t-item h4{font-size:1.2rem;margin:4px 0}
+  .t-item p{color:var(--muted);font-size:.93rem}
+
+  /* ---------- AWARDS / REFLECTION ---------- */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px}
+  .cert{display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
+  .cert-ph{width:72px;height:72px;flex:none;border-radius:12px;border:2px dashed var(--purple-200);display:grid;place-items:center;font-size:1.8rem;background:var(--purple-50)}
+  .cert h4{font-size:1rem}
+  .cert p{color:var(--muted);font-size:.86rem}
+  .quote{background:var(--purple-900);color:#fff;border-radius:var(--radius);padding:30px;position:relative;margin-bottom:16px}
+  .quote::before{content:"\201C";font-family:Georgia,serif;font-size:5rem;position:absolute;top:-14px;left:18px;color:var(--amber);opacity:.9}
+  .quote p{position:relative;font-size:1.02rem;color:#efe6fb;padding-top:18px}
+  .quote cite{display:block;margin-top:14px;color:var(--amber);font-style:normal;font-weight:600;font-size:.9rem}
+
+  /* ---------- CONTACT ---------- */
+  .contact{background:linear-gradient(140deg,var(--purple-900),var(--purple-600));color:#fff}
+  .contact h2{color:#fff}
+  .contact .lead{color:var(--purple-200)}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start;margin-top:10px}
+  form{background:#fff;border-radius:var(--radius);padding:30px;color:var(--ink)}
+  label{display:block;font-weight:600;font-size:.88rem;margin:14px 0 6px;color:var(--purple-900)}
+  input,textarea,select{width:100%;padding:12px 14px;border:2px solid var(--purple-200);border-radius:12px;font-family:var(--body);font-size:.95rem}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:var(--purple-500)}
+  .form-note{font-size:.8rem;color:var(--muted);margin-top:12px}
+  .socials{display:flex;gap:12px;margin-top:26px}
+  .socials a{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.12);display:grid;place-items:center;color:#fff;text-decoration:none;font-size:1.2rem}
+
+  footer{background:var(--purple-900);color:var(--purple-200);text-align:center;padding:26px 0;font-size:.88rem;border-top:1px solid rgba(255,255,255,.08)}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:900px){
+    .hero-grid,.about-grid,.feat-grid,.contact-grid,.two-col{grid-template-columns:1fr}
+    .portrait{max-width:360px;margin:20px auto 0}
+    .chip-a{left:-4%}.chip-b{right:-4%}
+    .timeline::before{left:12px}
+    .t-item,.t-item:nth-child(even){width:100%;left:0;text-align:left;padding:0 0 30px 42px}
+    .t-item:nth-child(odd){text-align:left}
+    .t-item::after,.t-item:nth-child(odd)::after,.t-item:nth-child(even)::after{left:3px;right:auto}
+    .detail-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:720px){
+    .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:20px 6%;gap:16px;border-bottom:1px solid var(--purple-200)}
+    .nav-links.show{display:flex}
+    .menu-btn{display:block}
+    .pillars{grid-template-columns:1fr}
+    section{padding:64px 0}
+    .modal-content{padding:24px}
+  }
+</style>
+</head>
+<body>
+
+<div style="background:#ffb400;color:#2a1145;text-align:center;font-weight:600;font-size:.88rem;padding:8px 12px">Sample student portfolio: a demo of the Masterminds capstone website template. Student name and details are illustrative.</div>
+<!-- ======================= NAV ======================= -->
+<header>
+  <nav class="wrap">
+    <a href="#top" class="logo"><span class="logo-badge">✦</span> <span>Alex</span></a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#capstone">Capstone</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Masterminds VIP · Capstone Portfolio 2026–27</span>
+      <h1>Hi, I'm <span>Alex</span>.<br>I build things that solve real problems.</h1> <!-- EDIT -->
+      <p>I'm a Year 7 student who loves robotics, rockets and making films with AI. This site shows the projects I designed, built and tested this year, and what I learned from each one.</p> <!-- EDIT -->
+      <div class="btns">
+        <a href="#projects" class="btn btn-amber">See my projects →</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b data-count="9">0</b><small>Projects built</small></div>   <!-- EDIT -->
+        <div class="stat"><b data-count="5">0</b><small>Subject areas</small></div>
+        <div class="stat"><b data-count="120">0</b><small>Hours of making</small></div> <!-- EDIT -->
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="images/me.jpg" alt="Portrait of the student" onerror="this.remove()">
+      <div class="ph">
+        <svg width="90" height="90" viewBox="0 0 90 90" fill="none"><circle cx="45" cy="34" r="17" stroke="#e3d4f5" stroke-width="3"/><path d="M14 82c4-18 17-27 31-27s27 9 31 27" stroke="#e3d4f5" stroke-width="3" stroke-linecap="round"/></svg>
+        <b>Student photo</b><br>goes here
+      </div>
+      <div class="float-chip chip-a">🤖 Robotics</div>
+      <div class="float-chip chip-b">🎬 AI Filmmaker</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ABOUT ======================= -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow">About me</span>
+      <h2 class="section-title">Curious, hands-on, always asking "what if?"</h2>
+      <p class="lead">I got hooked on STEAM the day our cardboard rocket stood up in the classroom. I like problems where I can build something, test it, and make it better. Next, I want to design a device that helps people in my community.</p>
+      <div class="about-card" style="margin-top:26px">
+        <h4>Skills I've practised</h4>
+        <div class="skills">
+          <span class="skill">Arduino & sensors</span>
+          <span class="skill">Tinkercad circuits</span>
+          <span class="skill">Prompt engineering</span>
+          <span class="skill">Sonic Pi live coding</span>
+          <span class="skill">Suno AI music</span>
+          <span class="skill">Photography</span>
+          <span class="skill">Business planning</span>
+          <span class="skill">Public speaking</span>
+          <span class="skill">3D design</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">My portfolio pillars</span>
+      <div class="pillars">
+        <div class="pillar" style="--c:var(--teal)"><span class="ico">🔬</span><h4>STEAM</h4><p>Rockets, hydroponics, bridges and the science behind them.</p></div>
+        <div class="pillar" style="--c:var(--sky)"><span class="ico">⚙️</span><h4>Coding & Robotics</h4><p>Arduino builds that sense, measure and react.</p></div>
+        <div class="pillar" style="--c:var(--purple-500)"><span class="ico">✨</span><h4>AI</h4><p>Music videos and short films made with AI tools.</p></div>
+        <div class="pillar" style="--c:var(--coral)"><span class="ico">📷</span><h4>Digital Arts</h4><p>Photography, light painting and film techniques.</p></div>
+        <div class="pillar" style="--c:var(--amber);grid-column:1/-1"><span class="ico">💡</span><h4>Business & Sustainability</h4><p>Real business plans with costs, prices and a pitch.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FEATURED CAPSTONE ======================= -->
+<section class="featured" id="capstone">
+  <div class="wrap">
+    <span class="eyebrow">Featured capstone</span>
+    <h2 class="section-title">The Smart Cane: helping people "see" with sound</h2> <!-- EDIT -->
+    <p class="lead">My biggest project of the year combined STEAM design, Arduino coding and AI. Here's how it went from an idea to a working prototype.</p>
+    <div class="feat-grid">
+      <div class="feat-media" id="featMedia"></div>
+      <div>
+        <span class="badge">Design · Build · Showcase</span>
+        <ol class="steps">
+          <li><b>The problem</b><span>People with visual impairments can bump into objects at head or waist height that a normal cane misses.</span></li>
+          <li><b>My idea</b><span>An ultrasonic sensor on the cane measures distance and buzzes faster as an obstacle gets closer.</span></li>
+          <li><b>Build & test</b><span>Simulated in Tinkercad, built on Arduino, then tested at 3 distances and improved the code with AI help.</span></li>
+          <li><b>What I'd improve</b><span>The buzzer was hard to hear outdoors, so my next version adds a vibration motor in the handle.</span></li>
+        </ol>
+        <button class="btn btn-purple" onclick="openProject('cane')">Read the full project →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROJECTS ======================= -->
+<section id="projects">
+  <div class="wrap">
+    <span class="eyebrow">Project gallery</span>
+    <h2 class="section-title">Things I've designed and built</h2>
+    <p class="lead">Click any project to see the problem, the process, the evidence and what I learned.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- ======================= JOURNEY ======================= -->
+<section class="journey" id="journey">
+  <div class="wrap">
+    <span class="eyebrow">My learning journey</span>
+    <h2 class="section-title">One year, three terms, lots of prototypes</h2>
+    <div class="timeline">
+      <div class="t-item"><small>Term 1 · Sep–Dec</small><h4>Aerospace & sensing with waves</h4><p>Built a walk-in cardboard rocket, learned about orbits, then made an ultrasonic radar with Arduino.</p></div>
+      <div class="t-item"><small>Term 2 · Jan–Mar</small><h4>Bridges & future farming</h4><p>From Cubism to bridge trusses, then a solar-powered hydroponic tower.</p></div>
+      <div class="t-item"><small>Term 3 · Apr–Jun</small><h4>AI films & my business</h4><p>Produced an AI music video and wrote a full business plan. Launched this website.</p></div>
+      <div class="t-item"><small>Next year</small><h4>What's next?</h4><p>An automated vertical farm that waters itself and posts its sensor readings online.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= AWARDS + REFLECTION ======================= -->
+<section id="awards">
+  <div class="wrap">
+    <span class="eyebrow">Recognition & reflection</span>
+    <h2 class="section-title">Certificates, showcases & feedback</h2>
+    <div class="two-col">
+      <div>
+        <div class="cert"><div class="cert-ph">🏅</div><div><h4>STEAM Expo Presenter</h4><p>Presented my project to students, teachers and parents. Presented the walk-in rocket and orbits model.</p></div></div>
+        <div class="cert"><div class="cert-ph">🎓</div><div><h4>Certificate name</h4><p>Completed an online Arduino starter course.</p></div></div>
+        <div class="cert"><div class="cert-ph">🏆</div><div><h4>Competition / award</h4><p>Entered a school design challenge and learned how to pitch an idea in 60 seconds.</p></div></div>
+      </div>
+      <div>
+        <div class="quote"><p>Sample teacher comment: Students add real feedback from their teachers here, so visitors see how the project was assessed.</p><cite>STEAM & Innovation teacher</cite></div>
+        <div class="quote" style="background:var(--purple-600)"><p>My radar kept giving random readings for a whole week. I learned that debugging is just testing one thing at a time, and not giving up.</p><cite>Alex, Year 7</cite></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACT ======================= -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow" style="color:var(--amber)">Contact</span>
+      <h2 class="section-title">Want to know more about a project?</h2>
+      <p class="lead">Send a message using the form. It goes to my parent or teacher first, who will pass it on to me.</p>
+      <div class="socials">
+        <a href="#" aria-label="YouTube channel" title="YouTube (add your link)">▶</a>
+        <a href="#" aria-label="GitHub" title="GitHub (add your link)">⌘</a>
+        <a href="#" aria-label="Download CV" title="Portfolio PDF (add your link)">⇩</a>
+      </div>
+    </div>
+    <!--
+      FORM: This demo form does not send anything yet.
+      To make it work, replace the whole <form> with your form
+      embed code (e.g. a Zoho Forms or Formspree embed), or set
+      action="YOUR_FORM_ENDPOINT" method="POST".
+    -->
+    <form id="contactForm" onsubmit="event.preventDefault();this.querySelector('.form-note').textContent='✅ Demo only: connect a form service to send messages.';">
+      <label for="n">Your name</label>
+      <input id="n" name="name" placeholder="e.g. Ms. Sarah" required>
+      <label for="e">Email</label>
+      <input id="e" type="email" name="email" placeholder="you@example.com" required>
+      <label for="t">I'm interested in…</label>
+      <select id="t" name="topic">
+        <option>A specific project</option>
+        <option>Collaborating on a build</option>
+        <option>A competition or event</option>
+        <option>Something else</option>
+      </select>
+      <label for="m">Message</label>
+      <textarea id="m" name="message" rows="4" placeholder="Write your message…" required></textarea>
+      <button class="btn btn-purple" style="margin-top:18px">Send message</button>
+      <p class="form-note">Messages are read by a parent or teacher first.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © <span id="yr"></span> Sample student portfolio · Masterminds STEAM Studio · Built with HTML, CSS & JavaScript, hosted on GitHub Pages
+</footer>
+
+<!-- ======================= PROJECT MODAL ======================= -->
+<div class="modal" id="modal" onclick="if(event.target===this)closeProject()">
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="close" onclick="closeProject()" aria-label="Close">×</button>
+    <div class="modal-media" id="mMedia"></div>
+    <div class="modal-content" id="mContent"></div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   CATEGORIES — colour + label for each filter button
+   ========================================================= */
+const CATS = {
+  steam:    {label:"STEAM",             color:"#19b3a6"},
+  coding:   {label:"Coding & Robotics", color:"#3d9be9"},
+  ai:       {label:"AI",                color:"#7438b8"},
+  arts:     {label:"Digital Arts",      color:"#ff6b5b"},
+  business: {label:"Business",          color:"#ffb400"}
+};
+
+/* =========================================================
+   ILLUSTRATIONS — shown until you add a real photo
+   ========================================================= */
+const ART = {
+radar:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="250" fill="#0d2a3f"/><g transform="translate(200,225)" fill="none" stroke="#2fe3a2" stroke-opacity=".5"><path d="M-180 0A180 180 0 0 1 180 0"/><path d="M-130 0A130 130 0 0 1 130 0"/><path d="M-80 0A80 80 0 0 1 80 0"/><path d="M-30 0A30 30 0 0 1 30 0"/><line x1="0" y1="0" x2="0" y2="-180"/><line x1="0" y1="0" x2="-127" y2="-127"/><line x1="0" y1="0" x2="127" y2="-127"/></g><path d="M200 225 L330 95 A180 180 0 0 1 380 225Z" fill="#2fe3a2" fill-opacity=".25"/><line x1="200" y1="225" x2="330" y2="95" stroke="#2fe3a2" stroke-width="3"/><circle cx="300" cy="150" r="7" fill="#ff6b5b"/><circle cx="120" cy="140" r="5" fill="#ff6b5b" fill-opacity=".6"/><rect x="170" y="200" width="60" height="25" rx="4" fill="#3d9be9"/><circle cx="188" cy="212" r="7" fill="#cde"/><circle cx="212" cy="212" r="7" fill="#cde"/></svg>`,
+cane:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="250" fill="#f3ecfb"/><rect y="215" width="400" height="35" fill="#d9c7f0"/><line x1="110" y1="40" x2="170" y2="215" stroke="#2a1145" stroke-width="9" stroke-linecap="round"/><path d="M110 40 q-10 -25 15 -25" stroke="#2a1145" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="125" y="110" width="34" height="22" rx="4" transform="rotate(-18 142 121)" fill="#3d9be9"/><circle cx="137" cy="122" r="5" fill="#fff"/><circle cx="150" cy="118" r="5" fill="#fff"/><g fill="none" stroke="#7438b8" stroke-width="4" stroke-linecap="round"><path d="M185 100 q14 18 0 36"/><path d="M205 88 q24 30 0 60"/><path d="M225 76 q34 42 0 84"/></g><rect x="280" y="95" width="70" height="120" rx="8" fill="#ffb400"/><rect x="292" y="110" width="46" height="8" rx="4" fill="#fff" opacity=".7"/><text x="315" y="175" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#2a1145">!</text></svg>`,
+rocket:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="250" fill="#1a0b30"/><g fill="#fff"><circle cx="40" cy="30" r="1.5"/><circle cx="90" cy="70" r="1"/><circle cx="350" cy="40" r="1.5"/><circle cx="300" cy="200" r="1"/><circle cx="60" cy="190" r="1.2"/><circle cx="370" cy="130" r="1"/></g><circle cx="280" cy="140" r="36" fill="#3d9be9"/><path d="M262 125 q12 -8 20 4 q10 10 -4 18 q-14 4 -16 -22" fill="#7bc043"/><g fill="none" stroke="#e3d4f5" stroke-dasharray="4 6"><ellipse cx="280" cy="140" rx="60" ry="22"/><ellipse cx="280" cy="140" rx="90" ry="38"/><ellipse cx="280" cy="140" rx="115" ry="55"/></g><circle cx="338" cy="148" r="5" fill="#ffb400"/><circle cx="196" cy="125" r="5" fill="#ff6b5b"/><g transform="translate(100 40) rotate(20)"><path d="M0 0 C18 20 18 70 18 110 L-18 110 C-18 70 -18 20 0 0Z" fill="#f4f0fa"/><circle cy="50" r="10" fill="#3d9be9" stroke="#7438b8" stroke-width="3"/><path d="M-18 85 L-34 120 L-18 110Z M18 85 L34 120 L18 110Z" fill="#ff6b5b"/><path d="M-12 112 Q0 160 12 112Z" fill="#ffb400"/></g></svg>`,
+hydro:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="250" fill="#e9f7f1"/><circle cx="330" cy="55" r="28" fill="#ffb400"/><g stroke="#ffb400" stroke-width="4" stroke-linecap="round"><line x1="330" y1="12" x2="330" y2="20"/><line x1="287" y1="55" x2="295" y2="55"/><line x1="300" y1="25" x2="305" y2="30"/></g><rect x="250" y="120" width="70" height="40" rx="4" fill="#2a1145" transform="rotate(-15 285 140)"/><g stroke="#3d9be9" stroke-width="2" transform="rotate(-15 285 140)"><line x1="262" y1="120" x2="262" y2="160"/><line x1="285" y1="120" x2="285" y2="160"/><line x1="308" y1="120" x2="308" y2="160"/></g><rect x="150" y="40" width="44" height="185" rx="10" fill="#fff" stroke="#19b3a6" stroke-width="4"/><g fill="#7bc043"><ellipse cx="135" cy="70" rx="18" ry="9"/><ellipse cx="209" cy="105" rx="18" ry="9"/><ellipse cx="135" cy="140" rx="18" ry="9"/><ellipse cx="209" cy="175" rx="18" ry="9"/></g><g fill="#19b3a6"><circle cx="150" cy="75" r="6"/><circle cx="194" cy="110" r="6"/><circle cx="150" cy="145" r="6"/><circle cx="194" cy="180" r="6"/></g><rect x="120" y="222" width="104" height="18" rx="6" fill="#19b3a6"/><path d="M172 60 v150" stroke="#3d9be9" stroke-width="3" stroke-dasharray="6 5"/></svg>`,
+bridge:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="250" fill="#fff6e0"/><rect y="190" width="400" height="60" fill="#3d9be9" opacity=".35"/><rect x="0" y="150" width="60" height="100" fill="#c9a56b"/><rect x="340" y="150" width="60" height="100" fill="#c9a56b"/><g stroke="#2a1145" stroke-width="5" fill="none" stroke-linejoin="round"><path d="M60 150 H340"/><path d="M60 150 L95 100 H305 L340 150"/><path d="M95 100 L130 150 L165 100 L200 150 L235 100 L270 150 L305 100"/></g><g transform="translate(40 30)" fill="none" stroke="#7438b8" stroke-width="3"><path d="M0 20 L20 10 L40 20 L20 30Z" fill="#e3d4f5"/><path d="M0 20 V45 L20 55 V30" fill="#d9c7f0"/><path d="M40 20 V45 L20 55" fill="#c3a8e6"/></g><g transform="translate(320 25)" fill="none" stroke="#ff6b5b" stroke-width="3"><path d="M0 14 L14 7 L28 14 L14 21Z"/><path d="M0 14 V32 L14 39 V21"/><path d="M28 14 V32 L14 39"/></g></svg>`,
+music:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mg" x1="0" x2="1"><stop offset="0" stop-color="#4b1d7a"/><stop offset="1" stop-color="#ff6b5b"/></linearGradient></defs><rect width="400" height="250" fill="url(#mg)"/><g fill="#fff" opacity=".85"><rect x="40" y="110" width="8" height="30" rx="4"/><rect x="56" y="90" width="8" height="70" rx="4"/><rect x="72" y="100" width="8" height="50" rx="4"/><rect x="88" y="75" width="8" height="100" rx="4"/><rect x="104" y="95" width="8" height="60" rx="4"/><rect x="288" y="95" width="8" height="60" rx="4"/><rect x="304" y="80" width="8" height="90" rx="4"/><rect x="320" y="100" width="8" height="50" rx="4"/><rect x="336" y="88" width="8" height="74" rx="4"/><rect x="352" y="110" width="8" height="30" rx="4"/></g><circle cx="200" cy="125" r="52" fill="#fff" opacity=".95"/><path d="M186 100 L228 125 L186 150Z" fill="#7438b8"/><text x="200" y="225" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" opacity=".8">♪ Sonic Pi · Suno · AI visuals ♪</text></svg>`,
+shutter:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="250" fill="#0b0716"/><g fill="none" stroke-linecap="round" stroke-width="5"><path d="M20 180 C100 40 180 230 260 90 S370 60 390 140" stroke="#ffb400"/><path d="M20 200 C110 80 170 240 270 120 S360 100 390 170" stroke="#ff6b5b" opacity=".85"/><path d="M30 150 C120 20 200 200 280 60 S360 30 390 100" stroke="#19b3a6" opacity=".8"/></g><g transform="translate(160 150)"><rect width="80" height="52" rx="8" fill="#2a1145" stroke="#e3d4f5" stroke-width="2"/><rect x="10" y="-10" width="22" height="12" rx="3" fill="#2a1145" stroke="#e3d4f5" stroke-width="2"/><circle cx="40" cy="26" r="17" fill="#1a0b30" stroke="#e3d4f5" stroke-width="3"/><circle cx="40" cy="26" r="7" fill="#3d9be9"/></g><text x="380" y="235" text-anchor="end" font-family="monospace" font-size="13" fill="#e3d4f5" opacity=".7">1/2s · f/8 · ISO 100</text></svg>`,
+mocktail:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="250" fill="#fff4ec"/><g transform="translate(70 40)"><path d="M0 20 H90 L75 170 H15Z" fill="#fff" stroke="#2a1145" stroke-width="4"/><path d="M6 70 H84 L75 165 H15Z" fill="#ff6b5b" opacity=".85"/><path d="M8 70 H82 L80 95 H10Z" fill="#ffb400" opacity=".7"/><circle cx="85" cy="22" r="22" fill="#7bc043"/><circle cx="85" cy="22" r="14" fill="#c9eba3"/><line x1="55" y1="-10" x2="40" y2="150" stroke="#7438b8" stroke-width="6" stroke-linecap="round"/><rect x="25" y="100" width="16" height="16" rx="3" fill="#fff" opacity=".7" transform="rotate(15 33 108)"/></g><g transform="translate(220 60)"><rect width="140" height="130" rx="12" fill="#fff" stroke="#e3d4f5" stroke-width="3"/><rect x="18" y="80" width="20" height="35" rx="3" fill="#e3d4f5"/><rect x="48" y="60" width="20" height="55" rx="3" fill="#c3a8e6"/><rect x="78" y="40" width="20" height="75" rx="3" fill="#7438b8"/><rect x="108" y="20" width="20" height="95" rx="3" fill="#ffb400"/><path d="M20 70 L58 50 L88 32 L120 12" stroke="#ff6b5b" stroke-width="3" fill="none"/></g></svg>`,
+ev:`<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="250" fill="#eaf4fd"/><path d="M0 200 L90 120 L150 170 L230 90 L330 180 L400 140 V250 H0Z" fill="#c6dcef"/><path d="M250 200 L290 150 L330 200Z" fill="#ffb400"/><path d="M290 150 V200" stroke="#2a1145" stroke-width="2"/><rect y="200" width="400" height="50" fill="#7bc043" opacity=".5"/><g transform="translate(50 150)"><path d="M10 40 L30 10 H120 L150 40 H170 V62 H0 V40Z" fill="#7438b8"/><path d="M40 16 H75 V38 H28Z M82 16 H115 L135 38 H82Z" fill="#e3d4f5"/><circle cx="40" cy="64" r="14" fill="#2a1145"/><circle cx="130" cy="64" r="14" fill="#2a1145"/><circle cx="40" cy="64" r="5" fill="#ccc"/><circle cx="130" cy="64" r="5" fill="#ccc"/></g><g transform="translate(70 40)"><rect width="110" height="46" rx="8" fill="#fff" stroke="#2a1145" stroke-width="3"/><rect x="110" y="14" width="8" height="18" rx="2" fill="#2a1145"/><rect x="7" y="7" width="70" height="32" rx="4" fill="#7bc043"/><text x="92" y="30" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2a1145" text-anchor="middle">⚡</text></g><text x="128" y="115" font-family="sans-serif" font-size="13" fill="#2a1145">kWh ÷ kW = hours</text></svg>`
+};
+
+/* =========================================================
+   PROJECTS — EDIT THIS LIST to add, remove or change projects
+   photo:   images/filename.jpg  (optional, replaces the drawing)
+   youtube: just the video ID, e.g. "dQw4w9WgXcQ" (optional)
+   gallery: up to 3 extra photos in images/
+   ========================================================= */
+const PROJECTS = [
+  { id:"cane", cat:"coding", art:"cane", title:"Smart Cane", photo:"images/cane.jpg", youtube:"",
+    summary:"An ultrasonic cane that buzzes faster as obstacles get closer.",
+    problem:"A normal white cane can't detect obstacles at waist or head height.",
+    process:"Sketched 3 designs, simulated the circuit in Tinkercad, built it with an Arduino Uno, HC-SR04 sensor and buzzer, then tested at 20 cm, 50 cm and 100 cm.",
+    learned:"Sound travels about 343 m/s, so the Arduino times the echo and divides by 2 to get distance.",
+    next:"Add a vibration motor so it works in noisy places.",
+    tools:["Arduino Uno","HC-SR04","Tinkercad","AI code helper"], time:"4 weeks",
+    gallery:["images/cane-1.jpg","images/cane-2.jpg","images/cane-3.jpg"] },
+
+  { id:"radar", cat:"coding", art:"radar", title:"Ultrasonic Radar", photo:"images/radar.jpg", youtube:"",
+    summary:"A servo-mounted sensor that sweeps 180° and draws what it detects.",
+    problem:"How do bats, ships and self-driving cars 'see' what's around them?",
+    process:"Mounted an ultrasonic sensor on a servo, coded a sweep from 0° to 180°, and sent the distance readings to a radar-style display on the laptop.",
+    learned:"The difference between ultrasound, RADAR (radio waves) and LiDAR (laser light).",
+    next:"Compare the radar's accuracy against a tape measure and graph the error.",
+    tools:["Arduino","Servo motor","Ultrasonic sensor","Processing"], time:"2 weeks",
+    gallery:["images/radar-1.jpg","images/radar-2.jpg","images/radar-3.jpg"] },
+
+  { id:"rocket", cat:"steam", art:"rocket", title:"Walk-in Rocket & Orbits", photo:"images/rocket.jpg", youtube:"",
+    summary:"A life-size cardboard rocket and a model of LEO, MEO and GEO orbits.",
+    problem:"Why do satellites in different orbits do different jobs?",
+    process:"Designed and built a walk-in rocket from cardboard, decorated the inside as a cockpit, and explained which satellites live in each orbit at the STEAM Expo.",
+    learned:"Centripetal force keeps a satellite curving around Earth instead of flying off.",
+    next:"Build a motorised orbit model with a stepper motor.",
+    tools:["Cardboard","Hot glue","Paint","Research"], time:"6 weeks",
+    gallery:["images/rocket-1.jpg","images/rocket-2.jpg","images/rocket-3.jpg"] },
+
+  { id:"hydro", cat:"steam", art:"hydro", title:"Solar Hydroponic Tower", photo:"images/hydro.jpg", youtube:"",
+    summary:"A vertical farm that grows plants without soil, powered by the sun.",
+    problem:"How can a city like Dubai grow fresh food with very little water and space?",
+    process:"Built a PVC tower with planting pockets, a small pump powered by a solar panel, and measured plant height every week.",
+    learned:"Plants need the right nutrients and pH, and the pump only runs when there is enough sunlight.",
+    next:"Automate watering with a moisture sensor and an Arduino.",
+    tools:["Solar panel","Water pump","PVC pipe","Arduino"], time:"Term 2",
+    gallery:["images/hydro-1.jpg","images/hydro-2.jpg","images/hydro-3.jpg"] },
+
+  { id:"bridge", cat:"steam", art:"bridge", title:"From Cubism to Bridges", photo:"images/bridge.jpg", youtube:"",
+    summary:"Using shapes and triangles to build a bridge that holds weight.",
+    problem:"Why are triangles the strongest shape for building?",
+    process:"Built cube structures from sticks, then designed a truss bridge and tested how much weight it held before bending.",
+    learned:"Triangles spread forces into tension and compression, so they don't change shape under load.",
+    next:"Test a different truss pattern and compare the results in a graph.",
+    tools:["Sticks","Glue","Weights","Ruler"], time:"Term 2",
+    gallery:["images/bridge-1.jpg","images/bridge-2.jpg","images/bridge-3.jpg"] },
+
+  { id:"music", cat:"ai", art:"music", title:"AI Music Video", photo:"images/music.jpg", youtube:"",
+    summary:"An original song and music video made with live coding and AI.",
+    problem:"Can AI help a student produce a full song and video, and where does the human creativity come in?",
+    process:"Wrote lyrics, built a beat in Sonic Pi, generated and mixed vocals with Suno, then made visuals with AI image and video tools.",
+    learned:"Good prompts are specific: genre, mood, tempo and instruments all change the result.",
+    next:"Make a short film with a storyboard and voice-over.",
+    tools:["Sonic Pi","Suno.ai","AI image tools","Video editor"], time:"5 weeks",
+    gallery:["images/music-1.jpg","images/music-2.jpg","images/music-3.jpg"] },
+
+  { id:"shutter", cat:"arts", art:"shutter", title:"Slow Shutter Light Painting", photo:"images/shutter.jpg", youtube:"",
+    summary:"Painting with light using long exposure photography.",
+    problem:"How do shutter speed, aperture and ISO change a photo?",
+    process:"Set the camera on a tripod, used a slow shutter speed in a dark room, and drew shapes with torches and LEDs.",
+    learned:"A slower shutter lets in more light and records movement as streaks.",
+    next:"Try light painting outdoors with traffic trails.",
+    tools:["Camera","Tripod","LED torches"], time:"2 weeks",
+    gallery:["images/shutter-1.jpg","images/shutter-2.jpg","images/shutter-3.jpg"] },
+
+  { id:"mocktail", cat:"business", art:"mocktail", title:"Fresh Mocktail Co.", photo:"images/mocktail.jpg", youtube:"",
+    summary:"A business plan for a healthy fresh-fruit mocktail stall.",
+    problem:"Can I start a small business that is healthy, sustainable and makes a profit?",
+    process:"Researched customers, designed the menu, worked out cost per cup and selling price, and pitched the plan.",
+    learned:"Profit = revenue − costs. A small price change can make a big difference.",
+    next:"Run a real stall at a school event and compare real sales to my forecast.",
+    tools:["Spreadsheet","Canva","Market research"], time:"3 weeks",
+    gallery:["images/mocktail-1.jpg","images/mocktail-2.jpg","images/mocktail-3.jpg"] },
+
+  { id:"ev", cat:"steam", art:"ev", title:"EV Camping Maths", photo:"images/ev.jpg", youtube:"",
+    summary:"Can an electric car's battery power a whole camping weekend?",
+    problem:"How long could an EV battery run lights, a fridge and a fan at a campsite?",
+    process:"Listed each device's power in watts, calculated energy in kWh, and compared it with the car's battery capacity.",
+    learned:"Energy (kWh) = power (kW) × time (h).",
+    next:"Add a solar panel and calculate how much energy it puts back.",
+    tools:["Calculator","Spreadsheet","Research"], time:"1 week",
+    gallery:["images/ev-1.jpg","images/ev-2.jpg","images/ev-3.jpg"] }
+];
+
+/* =========================================================
+   You don't need to edit below this line
+   ========================================================= */
+const grid = document.getElementById('grid');
+const filters = document.getElementById('filters');
+
+// show photo if it exists, otherwise keep the illustration
+function media(p){
+  return `<div class="m-art">${(ART[p.art]||'').replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ')}</div>` +
+         (p.photo ? `<img src="${p.photo}" alt="${p.title}" style="position:absolute;inset:0" onerror="this.remove()">` : '');
+}
+
+function renderFilters(){
+  const all = [['all','All projects']].concat(Object.entries(CATS).map(([k,v])=>[k,v.label]));
+  filters.innerHTML = all.map(([k,l],i)=>`<button class="filter ${i?'':'active'}" data-f="${k}">${l}</button>`).join('');
+  filters.onclick = e=>{
+    const b = e.target.closest('.filter'); if(!b) return;
+    filters.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    document.querySelectorAll('.card').forEach(c=>{
+      c.classList.toggle('hidden', b.dataset.f!=='all' && c.dataset.cat!==b.dataset.f);
+    });
+  };
+}
+
+function renderGrid(){
+  grid.innerHTML = PROJECTS.map(p=>{
+    const c = CATS[p.cat];
+    return `<article class="card" data-cat="${p.cat}" tabindex="0" onclick="openProject('${p.id}')" onkeydown="if(event.key==='Enter')openProject('${p.id}')">
+      <div class="card-media">${media(p)}<span class="tag" style="--c:${c.color}"><i></i>${c.label}</span></div>
+      <div class="card-body"><h3>${p.title}</h3><p>${p.summary}</p>
+      <div class="card-foot"><span>⏱ ${p.time}</span><b>View project →</b></div></div>
+    </article>`;
+  }).join('');
+}
+
+function openProject(id){
+  const p = PROJECTS.find(x=>x.id===id); if(!p) return;
+  const c = CATS[p.cat];
+  document.getElementById('mMedia').innerHTML = `<div style="position:relative;width:100%;height:100%">${media(p)}</div>`;
+  const video = p.youtube
+    ? `<div class="video-slot" style="padding:0;border:0"><iframe src="https://www.youtube-nocookie.com/embed/${p.youtube}" title="${p.title} video" allowfullscreen></iframe></div>`
+    : `<div class="video-slot">🎥 <b>Video placeholder</b><br>Record yourself explaining this project (1–2 min),<br>upload it to YouTube and paste the video ID into <code>youtube:</code></div>`;
+  const gal = (p.gallery||[]).map((g,i)=>`<div>📷 Photo ${i+1}<br><code>${g}</code><img src="${g}" alt="" onerror="this.remove()"></div>`).join('');
+  document.getElementById('mContent').innerHTML = `
+    <span class="tag" style="position:static;--c:${c.color};background:var(--purple-50)"><i></i>${c.label}</span>
+    <h3>${p.title}</h3><p class="lead">${p.summary}</p>
+    <div class="detail-grid">
+      <div class="detail"><h4>🎯 The problem</h4><p>${p.problem}</p></div>
+      <div class="detail"><h4>🛠 What I did</h4><p>${p.process}</p></div>
+      <div class="detail"><h4>💡 What I learned</h4><p>${p.learned}</p></div>
+      <div class="detail"><h4>🚀 Next time</h4><p>${p.next}</p></div>
+    </div>
+    <h4>Tools & materials</h4>
+    <div class="tools">${p.tools.map(t=>`<span class="skill">${t}</span>`).join('')}</div>
+    <h4 style="margin-top:22px">Video</h4>${video}
+    <h4 style="margin-top:22px">Evidence gallery</h4><div class="gallery">${gal}</div>`;
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeProject(){
+  document.getElementById('modal').classList.remove('open');
+  document.getElementById('mMedia').innerHTML=''; // stops video playing
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeProject(); });
+
+// featured image
+document.getElementById('featMedia').innerHTML = media(PROJECTS.find(p=>p.id==='cane'));
+
+// count-up stats
+const io = new IntersectionObserver(entries=>entries.forEach(en=>{
+  if(!en.isIntersecting) return;
+  const el = en.target, end = +el.dataset.count; let n = 0;
+  const step = Math.max(1, Math.ceil(end/40));
+  const t = setInterval(()=>{ n = Math.min(end, n+step); el.textContent = n + (end>=100?'+':''); if(n>=end) clearInterval(t); }, 30);
+  io.unobserve(el);
+}));
+document.querySelectorAll('[data-count]').forEach(el=>io.observe(el));
+
+document.querySelectorAll('.nav-links a').forEach(a=>a.onclick=()=>document.querySelector('.nav-links').classList.remove('show'));
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+renderFilters();
+renderGrid();
+</script>
+<style>.m-art,.m-art svg{width:100%;height:100%;display:block}.card-media,.feat-media,.modal-media{position:relative}</style>
+</body>
+</html>
